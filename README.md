@@ -1,4 +1,7 @@
 # Swahili Health MCP
+
+> **Health information only. Not medical advice.** This tool returns general public information. It does not diagnose, prescribe, or replace a qualified health worker. In an emergency in Kenya, call **999** or **112**, or Kenya Red Cross **1199**. *Taarifa kwa jumla tu, si ushauri wa kitabibu.* Status: experimental, not clinically validated.
+
 <!-- mcp-name: io.github.gabrielmahia/swahili-health-mcp -->
 
 Kenya **county-level** maternal health, child immunization and child stunting indicators for AI agents, from the DHS Program's **Kenya Demographic and Health Survey 2022**.
